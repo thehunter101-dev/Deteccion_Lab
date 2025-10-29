@@ -1,0 +1,10 @@
+./people_detection/.venv
+__pycache__/
+*.pyc
+.DS_Store
+.vscode/
+.idea/
+logs/
+data/
+models/
+./people_detection/yolov4.weights
