@@ -1,4 +1,4 @@
-./people_detection/.venv
+people_detection/.venv
 __pycache__/
 *.pyc
 .DS_Store
@@ -7,4 +7,4 @@ __pycache__/
 logs/
 data/
 models/
-./people_detection/yolov4.weights
+people_detection/yolov4.weights
